@@ -1,0 +1,8 @@
+{"level":"info","message":"Application started"}
+{"level":"info","message":"Login attempt by admin at 2025-04-07T18:42:01.000Z"}
+{"level":"info","message":"Successful login: admin"}
+{"level":"warn","message":"Failed login attempt for username: hacker at 2025-04-07T18:43:15.000Z"}
+{"level":"warn","message":"Wrong password entered for: admin"}
+{"level":"info","message":"New user created: Ali Hassan"}
+{"level":"info","message":"User deleted: ID 1014"}
+{"level":"info","message":"HTTPS Server Listening on port 8443"}
