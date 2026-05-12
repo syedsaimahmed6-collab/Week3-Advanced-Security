@@ -42,5 +42,5 @@ and a complete security checklist.
 - Task03_Week3_SyedSaimAhmed_DHC1014.docx — full report
 
 ## Related Repositories
-- Week 1: https://github.com/TumharaUsername/Week1-Security-Assessment
-- Week 2: https://github.com/TumharaUsername/Week2-Security-Implementation
+- Week 1: https://github.com/syedsaimahmed6-collab/Week1-Security-Assessment?authuser=0
+- Week 2: https://github.com/syedsaimahmed6-collab/Week2-Security-Implementation?authuser=0
